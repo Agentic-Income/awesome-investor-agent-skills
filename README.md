@@ -106,3 +106,5 @@ This monthly pulse queried selected GitHub repository metadata on **2026-08-05**
 [CC0 1.0](LICENSE) — dedicated to the public domain.
 
 Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-08-05**.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
