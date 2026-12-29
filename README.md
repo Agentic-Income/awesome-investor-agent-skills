@@ -1,5 +1,9 @@
 # Awesome Investor Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank and a colleague study a lit scale model at night with two robots and a red lobster">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/Agentic-Income/awesome-investor-agent-skills?style=flat)](https://github.com/Agentic-Income/awesome-investor-agent-skills) [![Last commit](https://img.shields.io/github/last-commit/Agentic-Income/awesome-investor-agent-skills?style=flat)](https://github.com/Agentic-Income/awesome-investor-agent-skills/commits/main)
 
 > Web-first research and analysis tools for investor workflows: educational research and simulation only, never personalized investment advice.
@@ -102,3 +106,5 @@ This monthly pulse queried selected GitHub repository metadata on **2026-08-05**
 [CC0 1.0](LICENSE) — dedicated to the public domain.
 
 Maintained as independent, web-first curation by FrankX. Last research pulse: **2026-08-05**.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).

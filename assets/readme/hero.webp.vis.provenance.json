@@ -1,0 +1,23 @@
+{
+  "$schema": "https://frankx.ai/schemas/vis-provenance-sidecar.schema.json",
+  "asset_id": "awesome-investor-agent-skills-readme-hero",
+  "image_path": "assets/readme/hero.webp",
+  "source_method": "crop-of-existing-generated-image",
+  "provider": "OpenAI",
+  "model": "ChatGPT image generation (exact model not recorded in the export)",
+  "prompt": null,
+  "prompt_note": "Not recovered. The image comes from the owner's ChatGPT export of 2026-11-28.",
+  "source_sha256": "0337266a09008e586c42eb8937d0bed7e0641cbdf528c52d1e0a01e481d7bcfc",
+  "sha256": "503f133d1eb4a77b172b1b07e46ceda8b8c20a260ce4a494bc5eee5bdea41295",
+  "alt": "Mini Frank and a colleague study a lit scale model at night with two robots and a red lobster",
+  "viewport": {
+    "width": 1600,
+    "height": 720
+  },
+  "rights_status": "generated-owned",
+  "rights": "All rights reserved, Frank Riemer. Not covered by the repository license. See assets/readme/NOTICE.md",
+  "agent": {
+    "coding_agent": "claude-code"
+  },
+  "timestamp": "2026-12-29T00:00:00Z"
+}
